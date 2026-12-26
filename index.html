@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Regex Railroad</title>
+<meta name="description" content="Paste a regular expression and see it as a railway map. Then run a train of text through it and watch where it stops.">
+<meta property="og:title" content="Regex Railroad">
+<meta property="og:description" content="Paste a regular expression and see it as a railway map. Then run a train of text through it and watch where it stops.">
+<meta property="og:image" content="https://vadym-rogynskyi.github.io/regex-railroad/cover.jpg">
+<meta property="og:url" content="https://vadym-rogynskyi.github.io/regex-railroad/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#004B8D">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><h1>Regex Railroad</h1><div class="in"><input id="re" spellcheck="false" autocapitalize="off" aria-label="Regular expression"><input id="fl" value="gm" spellcheck="false" aria-label="Flags"></div><div class="err" id="er" hidden></div></header>
+<div class="map" id="map"></div><main><section><h2>All aboard: test text</h2><div class="tx"><div class="hl" id="hl" aria-hidden="true"></div><textarea id="tx" spellcheck="false" aria-label="Test text"></textarea></div><div style="overflow-x:auto"><table id="tb"></table></div></section><section><h2>What each stop means</h2><ol id="ex"></ol></section><section class="lib"><h2>Timetable of useful patterns</h2><div id="lib"></div></section></main>
+<script src="kit.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
